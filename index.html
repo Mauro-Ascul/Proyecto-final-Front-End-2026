@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Construcciones ABSA S.A. | Proyecto Final</title>
+    <link rel="stylesheet" href="./styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400..900&display=swap" rel="stylesheet">
+</head>
+
+<body class="cinzel">
+    <header>
+        <a href="https://mauro-ascul.github.io/Front-End-2026/">
+            <img src="./img/logo_absa2.png" alt="Logo Construcciones ABSA S.A." class="home" width="75" height="75">
+        </a>
+
+    </header>
+
+    <nav>
+        <ul>
+            <li><a href="#empresa">La Empresa</a></li>
+            <li><a href="#servicios">Servicios</a></li>
+            <li><a href="#obras">Obras realizadas</a></li>
+            <li><a href="#clientes">Clientes</a></li>
+            <li><a href="#contacto">Contacto</a></li>
+        </ul>
+    </nav>
+
+    <main>
+        <section id="empresa">
+            <h2>La Empresa</h2>
+            <p>Somos una empresa que nació en 1989. En el año 1996, nos convertimos en ABSA S.A. Con más de 30 años de
+                experiencia en el mercado, dedicada al desarrollo de infraestructura industrial, residencial y
+                comercial.
+                Nuestra misión es transformar ideas en realidades estructurales sólidas y eficientes, garantizando los
+                más
+                altos estándares de seguridad, calidad y sustentabilidad.</p>
+        </section>
+
+        <section id="servicios">
+            <h2>Servicios</h2>
+            <ul class="grid">
+                <li class="caja fondoul">
+                    <span>Movimientos de suelos - $50000</span>
+                    <button onclick="agregarAlCarrito('Movimientos de suelos', 50000)">Agregar</button>
+                </li>
+                <li class="caja">
+                    <span>Hormigón armado - $85000</span>
+                    <button onclick="agregarAlCarrito('Hormigón armado', 85000)">Agregar</button>
+                </li>
+                <li class="caja fondoul">
+                    <span>Pavimentos - $70000</span>
+                    <button onclick="agregarAlCarrito('Pavimentos', 70000)">Agregar</button>
+                </li>
+                <li class="caja">
+                    <span>Pisos industriales - $90000</span>
+                    <button onclick="agregarAlCarrito('Pisos industriales', 90000)">Agregar</button>
+                </li>
+                <li class="caja fondoul">
+                    <span>Mamposterías - $40000</span>
+                    <button onclick="agregarAlCarrito('Mamposterías', 40000)">Agregar</button>
+                </li>
+                <li class="caja">
+                    <span>Tabiquería - $35000</span>
+                    <button onclick="agregarAlCarrito('Tabiquería', 35000)">Agregar</button>
+                </li>
+                <li class="caja fondoul">
+                    <span>Albañilería en general - $45000</span>
+                    <button onclick="agregarAlCarrito('Albañilería en general', 45000)">Agregar</button>
+                </li>
+                <li class="caja">
+                    <span>Plomería - $30000</span>
+                    <button onclick="agregarAlCarrito('Plomería', 30000)">Agregar</button>
+                </li>
+                <li class="caja fondoul">
+                    <span>Electricidad - $32000</span>
+                    <button onclick="agregarAlCarrito('Electricidad', 32000)">Agregar</button>
+                </li>
+                <li class="caja">
+                    <span>Estructuras y techados - $95000</span>
+                    <button onclick="agregarAlCarrito('Estructuras y techados', 95000)">Agregar</button>
+                </li>
+                <li class="caja fondoul">
+                    <span>Carpintería chapa y aluminio - $60000</span>
+                    <button onclick="agregarAlCarrito('Carpintería chapa y aluminio', 60000)">Agregar</button>
+                </li>
+            </ul>
+        </section>
+
+        <section id="carrito-seccion">
+            <h2>Armá tu presupuesto (<span id="contador-carrito">0</span>)</h2>
+
+            <ul id="lista-carrito"></ul>
+
+            <p><strong>Total estimado: $<span id="total-carrito">0</span></strong></p>
+            <button id="btn-vaciar">Vaciar presupuesto</button>
+        </section>
+
+        <section id="obras">
+            <h2>Obras realizadas</h2>
+            <div class="grid">
+                <img class="caja imagenes" src="./img/f1.jpeg" alt="Obra realizada 1 - Construcciones ABSA">
+                <img class="caja imagenes" src="./img/f2.jpeg" alt="Obra realizada 2 - Construcciones ABSA">
+                <img class="caja imagenes" src="./img/f3.jpeg" alt="Obra realizada 3 - Construcciones ABSA">
+                <img class="caja imagenes" src="./img/f4.jpeg" alt="Obra realizada 4 - Construcciones ABSA">
+                <img class="caja imagenes" src="./img/f5.jpeg" alt="Obra realizada 5 - Construcciones ABSA">
+                <img class="caja imagenes" src="./img/f6.jpeg" alt="Obra realizada 6 - Construcciones ABSA">
+                <img class="caja imagenes" src="./img/f7.jpeg" alt="Obra realizada 7 - Construcciones ABSA">
+                <img class="caja imagenes" src="./img/f8.jpeg" alt="Obra realizada 8 - Construcciones ABSA">
+                <img class="caja imagenes" src="./img/f9.jpeg" alt="Obra realizada 9 - Construcciones ABSA">
+            </div>
+
+            <div class="center">
+                <video controls poster="./img/logo-color.png" width="600" height="400">
+                    <source src="./img/v1.mp4" type="video/mp4">
+                    Tu navegador no soporta la reproducción de video.
+                </video>
+            </div>
+        </section>
+
+        <section id="clientes">
+            <h2>Clientes</h2>
+            <img src="./img/Marcas.png" alt="Logos de clientes de Construcciones ABSA" class="center">
+        </section>
+
+        <section id="contacto">
+            <h2>Contacto</h2>
+            <form action="https://formspree.io/f/xppwkqyv" method="post">
+                <label for="nombre">Nombre:</label>
+                <input type="text" id="nombre" name="nombre" required>
+
+                <label for="email">Correo Electrónico:</label>
+                <input type="email" id="email" name="email" required>
+
+                <label for="mensaje">Deje aquí su consulta:</label>
+                <textarea name="mensaje" id="mensaje" rows="4" cols="30" required></textarea>
+
+                <button type="submit">Enviar</button>
+            </form>
+        </section>
+    </main>
+
+    <footer class="fondoul">
+        <p>Construcciones ABSA S.A. - Oficina Técnica: Alte. Brown 1267 - General Rodríguez - Tel: 0237-485-3555</p>
+    </footer>
+
+    <script src="./script.js"></script>
+</body>
+
+</html>
